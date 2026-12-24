@@ -1,0 +1,18 @@
+{
+  "name": "Avon Food Labs",
+  "short_name": "Avon Food",
+  "description": "Avon Food Labs crafts quality food products with a focus on taste, hygiene, and innovation.",
+  "start_url": "/avon-labs/",
+  "scope": "/avon-labs/",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#1f6a45",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
